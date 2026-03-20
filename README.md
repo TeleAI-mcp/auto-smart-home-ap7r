@@ -1,2 +1,3 @@
-# auto-smart-home-ap7r
-Automated issue comment bot repository
+# Auto Smart Home Ap7R
+
+Automated issue comment bot repository.
